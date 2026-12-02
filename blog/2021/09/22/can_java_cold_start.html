@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>Can Java cold-start?</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="../../../../manorrock.css" rel="stylesheet" type="text/css"/>
+        <link rel="stylesheet" href="http://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.13.1/styles/vs.min.css" type="text/css"/>
+        <script src="http:////cdnjs.cloudflare.com/ajax/libs/highlight.js/9.13.1/highlight.min.js"></script>
+        <script>hljs.initHighlightingOnLoad();</script>
+        <script>
+            (function (i, s, o, g, r, a, m) {
+                i['GoogleAnalyticsObject'] = r;
+                i[r] = i[r] || function () {
+                    (i[r].q = i[r].q || []).push(arguments)
+                }, i[r].l = 1 * new Date();
+                a = s.createElement(o),
+                        m = s.getElementsByTagName(o)[0];
+                a.async = 1;
+                a.src = g;
+                m.parentNode.insertBefore(a, m)
+            })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+            ga('create', 'UA-10893862-1', 'auto');
+            ga('send', 'pageview');
+
+        </script>
+    </head>
+    <body>
+        <h1>Can Java cold-start?</h1>
+        <p>
+            To answer this question we really need to define what is meant with
+            cold-start. In this blog series we will explore several ways to look
+            at this problem as illustrated by the list below.
+        </p>
+        <ol>
+            <li>Time it takes for the Java process to be up and running</li>
+            <li>Time it takes for your Java container to be up and running</li>
+            <li>Time it takes for your server-less Java process to be up and running</li>
+        </ol>
+        <p>
+            We now have several ways of looking at what cold-start is? But what
+            about a Java process? Can we also look at that in different ways?
+            Absolutely, for many organization when they talk about a Java process
+            they would mean a Spring Boot application. So which frameworks, 
+            libraries, servers and tools are we going to have a look at? See
+            below for the list we will explore.
+        </p>
+        <b>Numbers for Java (randomly ordered)</b>
+        <ol>
+            <li><a href="../../10/15/can_java_cold_start_javase.html">JavaSE</a></li>
+            <li><a href="../../10/19/can_java_cold_start_spring_boot.html">Spring Boot</a></li>
+            <li><a href="../../10/22/can_java_cold_start_wildfly.html">WildFly</a></li>
+            <li><a href="../../10/25/can_java_cold_start_quarkus.html">Quarkus</a></li>
+            <li><a href="../../10/26/can_java_cold_start_tomcat.html">Tomcat</a></li>
+            <li><a href="../../10/27/can_java_cold_start_piranha.html">Piranha</a></li>
+            <li><a href="../../10/28/can_java_cold_start_micronaut.html">Micronaut</a></li>
+            <li><a href="../../10/29/can_java_cold_start_helidon.html">Helidon</a></li>
+            <li><a href="../../11/01/can_java_cold_start_glassfish.html">Glassfish</a></li>
+            <li><a href="../../11/02/can_java_cold_start_inverno_io.html">Inverno.io</a></li>
+            <li>Payara (version 5.2021.8 does not work with Java 17)</li>
+            <li><a href="../../11/04/can_java_cold_start_vert_x.html">Vert.X</a></li>
+            <li><a href="../../11/05/can_java_cold_start_openliberty.html">OpenLiberty</a></li>
+            <li><a href="../../11/08/can_java_cold_start_graalvm.html">GraalVM</a></li>
+            <li>Spring Native (version 0.10.5 does not work with Java 17)</li>
+        </ol>
+        <b>Numbers for other languages (randomly ordered)</b>
+        <ol>
+            <li><a href="../../11/10/can_ruby_cold_start.html">Ruby</a></li>
+            <li><a href="../../11/11/can_nodejs_cold_start.html">NodeJS</a></li>
+            <li><a href="../../11/12/can_python_cold_start.html">Python</a></li>
+            <li><a href="../../11/15/can_go_cold_start.html">Go</a></li>
+        </ol>
+        <p>
+            So how are we going to determine our numbers? For each entry in the 
+            list above we will write a HTTP endpoint that will return 
+            'Hello World' when invoked. And measure how long it takes for the
+            process to be up and running.
+        </p>
+        <p>
+            Posted September 22nd, 2021
+        </p>
+        <p>
+            <a href="../../../index.html">Up</a>
+        </p>
+    </body>
+</html>
